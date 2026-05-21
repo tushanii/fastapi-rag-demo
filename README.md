@@ -37,6 +37,7 @@ fastapi-rag-demo
 ├─ .env.example
 ├─ .gitignore
 ├─ render.yaml
+├─ runtime.txt
 └─ app.py
 ```
 
